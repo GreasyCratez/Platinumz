@@ -1,4 +1,4 @@
-# GreasyCratez Platinumz 0.1.1
+# GreasyCratez Platinumz 0.1.2
 
 ![Platinumz](docs/screenshots/platinumz.png)
 
@@ -51,6 +51,7 @@ MIT (see LICENSE). Fonts: SIL OFL.
 
 ## Changes
 
+- 0.1.2: factory preset volumes evened out, so this plugin matches the other GreasyCratez instruments. Saved projects keep their volume. Tested on the MPC Key 61 (MPC OS 3.11.0.12).
 - 0.1.1: first public release.
 
 ## Contact

@@ -13,6 +13,7 @@
 // Files: pl_params.h (tools/params.py), pl_bank.h (tools/bank.py), pl_rom.h (samples), pl_engine.h, pl_fx.h, pl_arp.h.
 // Parameter 0 is Volume.
 #include "mpc_plugin.h"
+#include "gc_levels.h"
 #include "gc_preset_report.h"
 #include "pl_arp.h"
 #include "pl_bank.h"
@@ -58,7 +59,7 @@ class Platinumz : public mpc::Plugin
         info.vendor = "GreasyCratez";
         info.isInstrument = true;
         info.uniqueId = MPC_FOURCC('P', 'l', 't', 'n');
-        info.version = 1010; // 0.1.1
+        info.version = 1020; // 0.1.2
         info.numInputs = 0;
         info.numOutputs = 2;
         info.tailSamples = 441000;
@@ -273,7 +274,7 @@ public:
             std::vector<float> v(base.begin(), base.end());
             for (int j = 0; j < pr.count; ++j) v[(size_t)pr.set[j].id] = pr.set[j].v;
             bank_.push_back(v);
-            addProgram(pr.name, v);
+            addProgram(pr.name, gclev::level(pr.name, v));
         }
         parsePatterns(patterns_);
     }
