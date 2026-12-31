@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "platinumz",
+  "kind": "instrument",
+  "style": "sampler-rompler",
+  "family": "Synth",
+  "tags": ["workstation", "rompler", "polyphonic", "piano", "strings", "pads", "arpeggiator", "drums"],
+  "clap": ["instrument", "synthesizer", "stereo"],
+  "vst3": "Instrument|Synth"
+}

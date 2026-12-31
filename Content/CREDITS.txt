@@ -1,0 +1,125 @@
+Platinumz sample ROM (c) 2026 GreasyCratez, MIT licence like the rest of the plugin.
+Each sound is a render of one of GreasyCratez's own instruments (nothing in them is sampled) or is computed by
+tools/make_content.py. There are no recordings by anyone else and nothing from any other maker's instrument.
+
+Grand mp       Grandz "First Light"
+Grand ff       Grandz "Pop Piano"
+House Piano    Grandz "House Chords"
+Felt Piano     Grandz "Felt and Breath"
+Tine EP mp     Tinez "Brass and Steel"
+Tine EP ff     Tinez "Brass and Steel"
+Reed EP        Tinez "Reed Bark"
+Digi EP        computed in tools/make_content.py
+Clav mp        Clavz "Rubber and Steel"
+Clav ff        Clavz "Hard Notes Ring"
+Harpsi         Clavz "Parlour"
+Organ Click    Drawbarz "Just The Ping"
+Organ Full     Drawbarz "Full Tilt"
+Organ Jazz     Drawbarz "Hard Bop"
+Squeeze Box    Breathz "Squeeze Box"
+Marimba        Malletz "Yarn and Rosewood"
+Xylophone      Malletz "Bright Xylophone"
+Vibes          Malletz "No Motor"
+Celeste        Malletz "Paper Celeste"
+Kalimba        Malletz "Thumbs"
+Music Box      Malletz "Wind It Up"
+Steel Drum     Malletz "Oil Drum Sun"
+Bronze Pots    Malletz "Bronze Kettles"
+Tube Bells     Malletz "Tower Tubes"
+Wine Glass     Malletz "Wine Glass Row"
+Soft Bell      computed in tools/make_content.py
+Glass Bell     computed in tools/make_content.py
+Crystal        computed in tools/make_content.py
+Tine Bell      computed in tools/make_content.py
+FM Chime       computed in tools/make_content.py
+Nylon Gtr      Acousticz "Concert Nylon"
+Steel Gtr      Acousticz "Clean Dreadnought"
+Clean Gtr      Electricz "Straight Into The Desk"
+Mute Gtr       Electricz "Funk Chicken"
+Lead Gtr       Electricz "Brit Lead"
+Harp           Harpz "Ebony and Gold"
+Koto           Breathz "Koto"
+Sitar          Clavz "Dusk Sitar"
+Glass Pluck    computed in tools/make_content.py
+Digi Pluck     computed in tools/make_content.py
+Nylon Synth    computed in tools/make_content.py
+Pizz Strings   computed in tools/make_content.py
+Finger Bass    Bassz "Finger Bass"
+Pick Bass      Bassz "Pick Rock"
+Slap Bass      Bassz "Bright Slap"
+Fretless       Bassz "Singing Fretless"
+Upright        Uprightz "Old Carved Bass"
+Saw Bass       computed in tools/make_content.py
+Square Bass    computed in tools/make_content.py
+FM Bass        computed in tools/make_content.py
+Sub Bass       computed in tools/make_content.py
+Reso Bass      computed in tools/make_content.py
+Strings mf     computed in tools/make_content.py
+Strings ff     computed in tools/make_content.py
+Staccato Str   computed in tools/make_content.py
+Marcato Str    computed in tools/make_content.py
+Violins        computed in tools/make_content.py
+Cellos         computed in tools/make_content.py
+Tremolo Str    computed in tools/make_content.py
+Solo Violin    Breathz "Slow Bow"
+Synth Strings  computed in tools/make_content.py
+Brass mf       computed in tools/make_content.py
+Brass ff       computed in tools/make_content.py
+Stab Brass     computed in tools/make_content.py
+Soft Horns     computed in tools/make_content.py
+Trombones      computed in tools/make_content.py
+Trumpet        computed in tools/make_content.py
+Mute Trumpet   computed in tools/make_content.py
+Synth Brass    computed in tools/make_content.py
+Sax            Breathz "Tenor Subtone"
+Flute          Breathz "Silver Flute"
+Pan Pipes      Breathz "Pan Pipes"
+Shakuhachi     Breathz "Bamboo Flute"
+Clarinet       computed in tools/make_content.py
+Oboe           computed in tools/make_content.py
+Choir Aah      computed in tools/make_content.py
+Choir Ooh      computed in tools/make_content.py
+Choir Eee      computed in tools/make_content.py
+Men Hmm        computed in tools/make_content.py
+Air Choir      computed in tools/make_content.py
+Vox Synth      computed in tools/make_content.py
+Warm Pad       computed in tools/make_content.py
+Glass Pad      computed in tools/make_content.py
+Breath Pad     computed in tools/make_content.py
+Sweep Pad      computed in tools/make_content.py
+Dark Pad       computed in tools/make_content.py
+Halo Pad       computed in tools/make_content.py
+Metal Pad      computed in tools/make_content.py
+Saw            computed in tools/make_content.py
+Square         computed in tools/make_content.py
+Pulse 25       computed in tools/make_content.py
+Pulse 10       computed in tools/make_content.py
+Triangle       computed in tools/make_content.py
+Sine           computed in tools/make_content.py
+Soft Saw       computed in tools/make_content.py
+Digital 1      computed in tools/make_content.py
+Digital 2      computed in tools/make_content.py
+Formant Wave   computed in tools/make_content.py
+Organ Wave     computed in tools/make_content.py
+Sync Wave      computed in tools/make_content.py
+Super Saw      computed in tools/make_content.py
+PWM Ensemble   computed in tools/make_content.py
+Orch Hit       computed in tools/make_content.py
+Brass Fall     computed in tools/make_content.py
+Dance Stab     computed in tools/make_content.py
+Rave Chord     computed in tools/make_content.py
+Impact         computed in tools/make_content.py
+Riser          computed in tools/make_content.py
+Reverse Cym    computed in tools/make_content.py
+White Noise    computed in tools/make_content.py
+Wind           computed in tools/make_content.py
+Vinyl Dust     computed in tools/make_content.py
+Hammer Knock   computed in tools/make_content.py
+Chiff          computed in tools/make_content.py
+Pick Click     computed in tools/make_content.py
+Kit Studio     computed in tools/make_content.py
+Kit Tight      computed in tools/make_content.py
+Kit Street     computed in tools/make_content.py
+Kit Club       Machinez "Nine Stock"
+Kit Boom       Machinez "Eight Stock"
+Kit Hands      Machinez "Latin Stock"

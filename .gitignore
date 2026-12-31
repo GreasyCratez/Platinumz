@@ -1,0 +1,33 @@
+# Build output, local copies and working notes (not part of the release)
+build/
+build*/
+dist/
+release/
+skins/
+*/build/
+*/skins/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+desktop.ini
+backup*/
+_backup*/
+packs/
+archive/
+*.log
+*.blend1
+*.wav
+NUL
+nul
+docs/DESIGN.md
+docs/PLAN.md
+docs/HANDOFF.md
+docs/HANDBOOK-ENTRY.md
+HANDBOOK-ENTRY.md
+docs/skin-preview/*Q-Link frames*.png
+docs/skin-preview/sdk/
+docs/skin-preview/before-after-*.png
+docs/SOURCES.md
+docs/ACCURACY.md
+docs/skin-preview/specimen-states.png

@@ -1,0 +1,18 @@
+{
+  "name": "Platinumz",
+  "manufacturer": "GreasyCratez",
+  "version": "0.1.1",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "instrument",
+  "uid": "Pltn",
+  "numInputs": 0,
+  "numOutputs": 2,
+  "category": "Synth",
+  "file32": "VST/platinumz-arm32.so",
+  "file64": "VST/platinumz-arm64.so",
+  "description": "A sampled workstation in the manner of the big touch-screen keyboards of the turn of the century. 121 sounds of our own (keys, bells, plucks, strings, brass, basses, pads, choirs, synth waves, hits and six drum kits), two layers a program with velocity switching, combinations of four parts, two arpeggiators with 32 patterns, two insert and two master effects, 128 programs.",
+  "author": "GreasyCratez",
+  "url": "https://greasy.wtf/cratez",
+  "license": "MIT"
+}
